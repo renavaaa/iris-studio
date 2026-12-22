@@ -1,9 +1,12 @@
 # IRIS Studio — software pengaturan untuk mouse Press Play IRIS V2 NearLink
 
-Aplikasi desktop Windows (Python + Tkinter) untuk mengatur mouse IRIS V2
-NearLink tanpa perlu membuka browser. Protokol HID-nya direverse-engineer
-dari aplikasi resmi (report ID `0x0B`, 64 byte), lalu diverifikasi langsung
-ke perangkat lewat VID `0x363C` / PID `0xEC05` (kabel) & `0xEC06` (dongle).
+Aplikasi desktop Windows (Python + Tkinter) untuk mengatur mouse Press Play IRIS V2 NearLink. Cocok untuk pemilik mouse model yang sama; perangkat lain belum didukung.
+
+Unduh versi siap pakai dari [GitHub Releases](https://github.com/renavaaa/iris-studio/releases/latest). Unduh `IRIS-Studio-windows.zip`, ekstrak, lalu jalankan `IRIS Studio.exe`. Windows mungkin menampilkan peringatan aplikasi yang belum dikenal karena rilis belum ditandatangani; lanjutkan hanya jika mempercayai rilis dari repo ini.
+
+Aplikasi berkomunikasi langsung dengan mouse melalui USB HID. Sambungkan mouse atau dongle NearLink sebelum membuka aplikasi. Jangan menjalankan dua versi aplikasi sekaligus.
+
+Protokol HID-nya direverse-engineer dari aplikasi resmi (report ID `0x0B`, 64 byte), lalu diverifikasi langsung ke perangkat lewat VID `0x363C` / PID `0xEC05` (kabel) & `0xEC06` (dongle).
 
 Ada dua versi aplikasi di repo ini:
 
